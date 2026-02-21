@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "email": "23f3004132@ds.study.iitm.ac.in",
+    "version": "aca4a414"
+  },
+  "products": [
+    { "id": "prod-aca4a414-001", "name": "Basic Item 1", "category": "books", "price": 328.48, "stock": 79, "rating": 2.2 },
+    { "id": "prod-aca4a414-002", "name": "Pro Item 2", "category": "clothing", "price": 388.02, "stock": 72, "rating": 2.6 },
+    { "id": "prod-aca4a414-003", "name": "Pro Item 3", "category": "books", "price": 312.95, "stock": 122, "rating": 2.1 },
+    { "id": "prod-aca4a414-004", "name": "Premium Item 4", "category": "sports", "price": 281.4, "stock": 49, "rating": 3 },
+    { "id": "prod-aca4a414-005", "name": "Standard Item 5", "category": "clothing", "price": 279.34, "stock": 91, "rating": 4.9 },
+    { "id": "prod-aca4a414-006", "name": "Standard Item 6", "category": "electronics", "price": 222.3, "stock": 113, "rating": 2.4 },
+    { "id": "prod-aca4a414-007", "name": "Basic Item 7", "category": "clothing", "price": 256.46, "stock": 119, "rating": 4.4 },
+    { "id": "prod-aca4a414-008", "name": "Pro Item 8", "category": "sports", "price": 422.32, "stock": 191, "rating": 3.6 },
+    { "id": "prod-aca4a414-009", "name": "Pro Item 9", "category": "electronics", "price": 394.5, "stock": 143, "rating": 4.9 },
+    { "id": "prod-aca4a414-010", "name": "Basic Item 10", "category": "home", "price": 408.15, "stock": 196, "rating": 3.1 },
+    { "id": "prod-aca4a414-011", "name": "Standard Item 11", "category": "books", "price": 91.16, "stock": 82, "rating": 1.6 },
+    { "id": "prod-aca4a414-012", "name": "Elite Item 12", "category": "home", "price": 350.43, "stock": 130, "rating": 1.7 },
+    { "id": "prod-aca4a414-013", "name": "Basic Item 13", "category": "books", "price": 344.97, "stock": 154, "rating": 4.4 },
+    { "id": "prod-aca4a414-014", "name": "Pro Item 14", "category": "electronics", "price": 366.69, "stock": 92, "rating": 1.7 },
+    { "id": "prod-aca4a414-015", "name": "Basic Item 15", "category": "electronics", "price": 374.82, "stock": 175, "rating": 1.1 },
+    { "id": "prod-aca4a414-016", "name": "Pro Item 16", "category": "clothing", "price": 374.1, "stock": 91, "rating": 4 },
+    { "id": "prod-aca4a414-017", "name": "Pro Item 17", "category": "sports", "price": 366.31, "stock": 128, "rating": 1.2 },
+    { "id": "prod-aca4a414-018", "name": "Premium Item 18", "category": "sports", "price": 210.39, "stock": 168, "rating": 3.8 }
+  ],
+  "aggregations": {
+    "books": {
+      "count": 4,
+      "inventoryValue": 124730.32
+    },
+    "clothing": {
+      "count": 4,
+      "inventoryValue": 117920.22
+    },
+    "electronics": {
+      "count": 4,
+      "inventoryValue": 180862.38
+    },
+    "home": {
+      "count": 2,
+      "inventoryValue": 125553.3
+    },
+    "sports": {
+      "count": 4,
+      "inventoryValue": 176684.92
+    }
+  }
+}
